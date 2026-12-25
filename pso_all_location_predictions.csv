@@ -1,0 +1,59 @@
+Location,Total_ATMs,Unique_Banks,Maximum_Bank_ATMs,ATM_Per_Bank,Bank_Diversity,Bank_Concentration,Coverage_Score,Coverage_Class,Coverage_Label,ATM_Cluster,Predicted_Coverage_Class,Predicted_Coverage_Label,ANN_Predicted_Class,ANN_Predicted_Label,Recommendation,Expansion_Priority,PSO_Predicted_Class,PSO_Predicted_Coverage,PSO_Confidence,Data_Split
+Aavin,1,1,1,1.0,0.09090909090909091,1.0,1.0,0,Low Coverage,0,0,Low Coverage,0,Low Coverage,Investigate potential ATM expansion,0.5,0,Low Coverage,100.0,Training
+Alagappan Nagar,1,1,1,1.0,0.09090909090909091,1.0,1.0,0,Low Coverage,0,0,Low Coverage,0,Low Coverage,Investigate potential ATM expansion,0.5,0,Low Coverage,100.0,Training
+Alangulam,1,1,1,1.0,0.09090909090909091,1.0,1.0,0,Low Coverage,0,0,Low Coverage,0,Low Coverage,Investigate potential ATM expansion,0.5,0,Low Coverage,100.0,Training
+Amman Sannathi,1,1,1,1.0,0.09090909090909091,1.0,1.0,0,Low Coverage,0,0,Low Coverage,0,Low Coverage,Investigate potential ATM expansion,0.5,0,Low Coverage,100.0,Training
+Anna Nagar,6,6,1,1.0,0.5454545454545454,0.16666666666666666,6.0,2,High Coverage,1,2,High Coverage,2,High Coverage,Maintain existing infrastructure,0.1429,2,High Coverage,86.38,Testing
+Apollo Nagar,1,1,1,1.0,0.09090909090909091,1.0,1.0,0,Low Coverage,0,0,Low Coverage,0,Low Coverage,Investigate potential ATM expansion,0.5,0,Low Coverage,100.0,Training
+Arasaradi,1,1,1,1.0,0.09090909090909091,1.0,1.0,0,Low Coverage,0,0,Low Coverage,0,Low Coverage,Investigate potential ATM expansion,0.5,0,Low Coverage,100.0,Training
+Bibikulam,2,2,1,1.0,0.18181818181818182,0.5,2.0,1,Medium Coverage,1,1,Medium Coverage,1,Medium Coverage,Review existing ATM coverage,0.3333,1,Medium Coverage,99.6,Training
+Bsnl Complex,1,1,1,1.0,0.09090909090909091,1.0,1.0,0,Low Coverage,0,0,Low Coverage,0,Low Coverage,Investigate potential ATM expansion,0.5,0,Low Coverage,100.0,Training
+Bypass Road,3,3,1,1.0,0.2727272727272727,0.3333333333333333,3.0,1,Medium Coverage,1,1,Medium Coverage,1,Medium Coverage,Review existing ATM coverage,0.25,1,Medium Coverage,74.06,Testing
+Chinna Chokkikulam,1,1,1,1.0,0.09090909090909091,1.0,1.0,0,Low Coverage,0,0,Low Coverage,0,Low Coverage,Investigate potential ATM expansion,0.5,0,Low Coverage,100.0,Testing
+Collectorate,1,1,1,1.0,0.09090909090909091,1.0,1.0,0,Low Coverage,0,0,Low Coverage,0,Low Coverage,Investigate potential ATM expansion,0.5,0,Low Coverage,100.0,Training
+Court,1,1,1,1.0,0.09090909090909091,1.0,1.0,0,Low Coverage,0,0,Low Coverage,0,Low Coverage,Investigate potential ATM expansion,0.5,0,Low Coverage,100.0,Training
+Dhanappa Mudali Street,1,1,1,1.0,0.09090909090909091,1.0,1.0,0,Low Coverage,0,0,Low Coverage,0,Low Coverage,Investigate potential ATM expansion,0.5,0,Low Coverage,100.0,Testing
+East Avani Moola Street,1,1,1,1.0,0.09090909090909091,1.0,1.0,0,Low Coverage,0,0,Low Coverage,0,Low Coverage,Investigate potential ATM expansion,0.5,0,Low Coverage,100.0,Training
+East Masi Street,1,1,1,1.0,0.09090909090909091,1.0,1.0,0,Low Coverage,0,0,Low Coverage,0,Low Coverage,Investigate potential ATM expansion,0.5,0,Low Coverage,100.0,Training
+East Veli Street,1,1,1,1.0,0.09090909090909091,1.0,1.0,0,Low Coverage,0,0,Low Coverage,0,Low Coverage,Investigate potential ATM expansion,0.5,0,Low Coverage,100.0,Training
+Gnanaolivupuram,2,2,1,1.0,0.18181818181818182,0.5,2.0,1,Medium Coverage,1,1,Medium Coverage,1,Medium Coverage,Review existing ATM coverage,0.3333,1,Medium Coverage,99.6,Training
+Goods Shed Street,2,2,1,1.0,0.18181818181818182,0.5,2.0,1,Medium Coverage,1,1,Medium Coverage,1,Medium Coverage,Review existing ATM coverage,0.3333,1,Medium Coverage,99.6,Training
+Grand Central West Perumal Maistry Street,1,1,1,1.0,0.09090909090909091,1.0,1.0,0,Low Coverage,0,0,Low Coverage,0,Low Coverage,Investigate potential ATM expansion,0.5,0,Low Coverage,100.0,Testing
+Kalavasal,1,1,1,1.0,0.09090909090909091,1.0,1.0,0,Low Coverage,0,0,Low Coverage,0,Low Coverage,Investigate potential ATM expansion,0.5,0,Low Coverage,100.0,Training
+Kalavasal Road,1,1,1,1.0,0.09090909090909091,1.0,1.0,0,Low Coverage,0,0,Low Coverage,0,Low Coverage,Investigate potential ATM expansion,0.5,0,Low Coverage,100.0,Training
+Kamarajar Salai,2,2,1,1.0,0.18181818181818182,0.5,2.0,1,Medium Coverage,1,1,Medium Coverage,1,Medium Coverage,Review existing ATM coverage,0.3333,1,Medium Coverage,99.6,Training
+Kknagar,4,3,2,1.3333333333333333,0.2727272727272727,0.5,3.6,2,High Coverage,2,2,High Coverage,2,High Coverage,Maintain existing infrastructure,0.2,2,High Coverage,69.69,Training
+Kochadai,1,1,1,1.0,0.09090909090909091,1.0,1.0,0,Low Coverage,0,0,Low Coverage,0,Low Coverage,Investigate potential ATM expansion,0.5,0,Low Coverage,100.0,Training
+Lady Doak College,1,1,1,1.0,0.09090909090909091,1.0,1.0,0,Low Coverage,0,0,Low Coverage,0,Low Coverage,Investigate potential ATM expansion,0.5,0,Low Coverage,100.0,Testing
+Madura Coats,1,1,1,1.0,0.09090909090909091,1.0,1.0,0,Low Coverage,0,0,Low Coverage,0,Low Coverage,Investigate potential ATM expansion,0.5,0,Low Coverage,100.0,Training
+Madurai Corporation Main Building,1,1,1,1.0,0.09090909090909091,1.0,1.0,0,Low Coverage,0,0,Low Coverage,0,Low Coverage,Investigate potential ATM expansion,0.5,0,Low Coverage,100.0,Testing
+Mattuthavani,1,1,1,1.0,0.09090909090909091,1.0,1.0,0,Low Coverage,0,0,Low Coverage,0,Low Coverage,Investigate potential ATM expansion,0.5,0,Low Coverage,100.0,Training
+Meenakshi Mission Hospital And Research Institute,1,1,1,1.0,0.09090909090909091,1.0,1.0,0,Low Coverage,0,0,Low Coverage,0,Low Coverage,Investigate potential ATM expansion,0.5,0,Low Coverage,100.0,Testing
+Melur,1,1,1,1.0,0.09090909090909091,1.0,1.0,0,Low Coverage,0,0,Low Coverage,0,Low Coverage,Investigate potential ATM expansion,0.5,0,Low Coverage,100.0,Testing
+Mkuniversity,1,1,1,1.0,0.09090909090909091,1.0,1.0,0,Low Coverage,0,0,Low Coverage,0,Low Coverage,Investigate potential ATM expansion,0.5,0,Low Coverage,100.0,Training
+Narayanapuram,3,3,1,1.0,0.2727272727272727,0.3333333333333333,3.0,1,Medium Coverage,1,1,Medium Coverage,1,Medium Coverage,Review existing ATM coverage,0.25,1,Medium Coverage,74.06,Training
+North Veli Street,2,2,1,1.0,0.18181818181818182,0.5,2.0,1,Medium Coverage,1,1,Medium Coverage,1,Medium Coverage,Review existing ATM coverage,0.3333,1,Medium Coverage,99.6,Testing
+Palanganatham,3,3,1,1.0,0.2727272727272727,0.3333333333333333,3.0,1,Medium Coverage,1,1,Medium Coverage,1,Medium Coverage,Review existing ATM coverage,0.25,1,Medium Coverage,74.06,Training
+Pasumalai,1,1,1,1.0,0.09090909090909091,1.0,1.0,0,Low Coverage,0,0,Low Coverage,0,Low Coverage,Investigate potential ATM expansion,0.5,0,Low Coverage,100.0,Training
+Police Commissioner Office,1,1,1,1.0,0.09090909090909091,1.0,1.0,0,Low Coverage,0,0,Low Coverage,0,Low Coverage,Investigate potential ATM expansion,0.5,0,Low Coverage,100.0,Training
+Pudur,1,1,1,1.0,0.09090909090909091,1.0,1.0,0,Low Coverage,0,0,Low Coverage,0,Low Coverage,Investigate potential ATM expansion,0.5,0,Low Coverage,100.0,Training
+Railway Quarters,1,1,1,1.0,0.09090909090909091,1.0,1.0,0,Low Coverage,0,0,Low Coverage,0,Low Coverage,Investigate potential ATM expansion,0.5,0,Low Coverage,100.0,Testing
+Railway Station,4,4,1,1.0,0.36363636363636365,0.25,4.0,2,High Coverage,1,2,High Coverage,2,High Coverage,Maintain existing infrastructure,0.2,2,High Coverage,86.38,Training
+Rajaji Hospital,1,1,1,1.0,0.09090909090909091,1.0,1.0,0,Low Coverage,0,0,Low Coverage,0,Low Coverage,Investigate potential ATM expansion,0.5,0,Low Coverage,100.0,Training
+Reserve Line,1,1,1,1.0,0.09090909090909091,1.0,1.0,0,Low Coverage,0,0,Low Coverage,0,Low Coverage,Investigate potential ATM expansion,0.5,0,Low Coverage,100.0,Training
+Shenoy Complex,1,1,1,1.0,0.09090909090909091,1.0,1.0,0,Low Coverage,0,0,Low Coverage,0,Low Coverage,Investigate potential ATM expansion,0.5,0,Low Coverage,100.0,Training
+Simmakkal,1,1,1,1.0,0.09090909090909091,1.0,1.0,0,Low Coverage,0,0,Low Coverage,0,Low Coverage,Investigate potential ATM expansion,0.5,0,Low Coverage,100.0,Training
+South Masi Street,2,2,1,1.0,0.18181818181818182,0.5,2.0,1,Medium Coverage,1,1,Medium Coverage,1,Medium Coverage,Review existing ATM coverage,0.3333,1,Medium Coverage,99.6,Testing
+South Veli Street,2,2,1,1.0,0.18181818181818182,0.5,2.0,1,Medium Coverage,1,1,Medium Coverage,1,Medium Coverage,Review existing ATM coverage,0.3333,1,Medium Coverage,99.6,Training
+Subramaniyapuram,1,1,1,1.0,0.09090909090909091,1.0,1.0,0,Low Coverage,0,0,Low Coverage,0,Low Coverage,Investigate potential ATM expansion,0.5,0,Low Coverage,100.0,Training
+Tallakulam,4,4,1,1.0,0.36363636363636365,0.25,4.0,2,High Coverage,1,2,High Coverage,2,High Coverage,Maintain existing infrastructure,0.2,2,High Coverage,86.38,Training
+Teppakulam,1,1,1,1.0,0.09090909090909091,1.0,1.0,0,Low Coverage,0,0,Low Coverage,0,Low Coverage,Investigate potential ATM expansion,0.5,0,Low Coverage,100.0,Testing
+Thirumangalam,1,1,1,1.0,0.09090909090909091,1.0,1.0,0,Low Coverage,0,0,Low Coverage,0,Low Coverage,Investigate potential ATM expansion,0.5,0,Low Coverage,100.0,Training
+Thirunagar,2,2,1,1.0,0.18181818181818182,0.5,2.0,1,Medium Coverage,1,1,Medium Coverage,1,Medium Coverage,Review existing ATM coverage,0.3333,1,Medium Coverage,99.6,Training
+Town Hall Road,1,1,1,1.0,0.09090909090909091,1.0,1.0,0,Low Coverage,0,0,Low Coverage,0,Low Coverage,Investigate potential ATM expansion,0.5,0,Low Coverage,100.0,Training
+Tvs Nagar,1,1,1,1.0,0.09090909090909091,1.0,1.0,0,Low Coverage,0,0,Low Coverage,0,Low Coverage,Investigate potential ATM expansion,0.5,0,Low Coverage,100.0,Testing
+Vilakkuthoon,2,2,1,1.0,0.18181818181818182,0.5,2.0,1,Medium Coverage,1,1,Medium Coverage,1,Medium Coverage,Review existing ATM coverage,0.3333,1,Medium Coverage,99.6,Training
+Vinayaganagar,1,1,1,1.0,0.09090909090909091,1.0,1.0,0,Low Coverage,0,0,Low Coverage,0,Low Coverage,Investigate potential ATM expansion,0.5,0,Low Coverage,100.0,Testing
+Visalakshipuram,1,1,1,1.0,0.09090909090909091,1.0,1.0,0,Low Coverage,0,0,Low Coverage,0,Low Coverage,Investigate potential ATM expansion,0.5,0,Low Coverage,100.0,Training
+West Masi Street,1,1,1,1.0,0.09090909090909091,1.0,1.0,0,Low Coverage,0,0,Low Coverage,0,Low Coverage,Investigate potential ATM expansion,0.5,0,Low Coverage,100.0,Training
+West Veli Street,1,1,1,1.0,0.09090909090909091,1.0,1.0,0,Low Coverage,0,0,Low Coverage,0,Low Coverage,Investigate potential ATM expansion,0.5,0,Low Coverage,100.0,Training

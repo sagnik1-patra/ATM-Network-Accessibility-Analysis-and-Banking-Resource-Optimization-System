@@ -1,0 +1,59 @@
+Location,Existing_ATMs,Target_ATMs,Initial_Deficit,PSO_Allocated_ATMs,Optimized_ATM_Count,Remaining_Deficit,Allocation_Status
+East Veli Street,1,3,2,1,2,1,Expansion Proposed
+Madurai Corporation Main Building,1,3,2,1,2,1,Expansion Proposed
+Kalavasal Road,1,3,2,1,2,1,Expansion Proposed
+Reserve Line,1,3,2,1,2,1,Expansion Proposed
+Dhanappa Mudali Street,1,3,2,1,2,1,Expansion Proposed
+Collectorate,1,3,2,1,2,1,Expansion Proposed
+Madura Coats,1,3,2,1,2,1,Expansion Proposed
+Lady Doak College,1,3,2,1,2,1,Expansion Proposed
+Arasaradi,1,3,2,1,2,1,Expansion Proposed
+Alagappan Nagar,1,3,2,1,2,1,Expansion Proposed
+South Masi Street,2,3,1,0,2,1,No Additional Allocation
+Railway Station,4,3,0,0,4,0,No Additional Allocation
+Railway Quarters,1,3,2,0,1,2,No Additional Allocation
+Rajaji Hospital,1,3,2,0,1,2,No Additional Allocation
+Pudur,1,3,2,0,1,2,No Additional Allocation
+Police Commissioner Office,1,3,2,0,1,2,No Additional Allocation
+Shenoy Complex,1,3,2,0,1,2,No Additional Allocation
+Simmakkal,1,3,2,0,1,2,No Additional Allocation
+Aavin,1,3,2,0,1,2,No Additional Allocation
+South Veli Street,2,3,1,0,2,1,No Additional Allocation
+Palanganatham,3,3,0,0,3,0,No Additional Allocation
+Subramaniyapuram,1,3,2,0,1,2,No Additional Allocation
+Tallakulam,4,3,0,0,4,0,No Additional Allocation
+Teppakulam,1,3,2,0,1,2,No Additional Allocation
+Thirumangalam,1,3,2,0,1,2,No Additional Allocation
+Thirunagar,2,3,1,0,2,1,No Additional Allocation
+Town Hall Road,1,3,2,0,1,2,No Additional Allocation
+Tvs Nagar,1,3,2,0,1,2,No Additional Allocation
+Vilakkuthoon,2,3,1,0,2,1,No Additional Allocation
+Vinayaganagar,1,3,2,0,1,2,No Additional Allocation
+Visalakshipuram,1,3,2,0,1,2,No Additional Allocation
+West Masi Street,1,3,2,0,1,2,No Additional Allocation
+Pasumalai,1,3,2,0,1,2,No Additional Allocation
+Meenakshi Mission Hospital And Research Institute,1,3,2,0,1,2,No Additional Allocation
+North Veli Street,2,3,1,0,2,1,No Additional Allocation
+Narayanapuram,3,3,0,0,3,0,No Additional Allocation
+Alangulam,1,3,2,0,1,2,No Additional Allocation
+Amman Sannathi,1,3,2,0,1,2,No Additional Allocation
+Anna Nagar,6,3,0,0,6,0,No Additional Allocation
+Apollo Nagar,1,3,2,0,1,2,No Additional Allocation
+Bibikulam,2,3,1,0,2,1,No Additional Allocation
+Bsnl Complex,1,3,2,0,1,2,No Additional Allocation
+Bypass Road,3,3,0,0,3,0,No Additional Allocation
+Chinna Chokkikulam,1,3,2,0,1,2,No Additional Allocation
+Court,1,3,2,0,1,2,No Additional Allocation
+East Avani Moola Street,1,3,2,0,1,2,No Additional Allocation
+East Masi Street,1,3,2,0,1,2,No Additional Allocation
+Gnanaolivupuram,2,3,1,0,2,1,No Additional Allocation
+Goods Shed Street,2,3,1,0,2,1,No Additional Allocation
+Grand Central West Perumal Maistry Street,1,3,2,0,1,2,No Additional Allocation
+Kalavasal,1,3,2,0,1,2,No Additional Allocation
+Kamarajar Salai,2,3,1,0,2,1,No Additional Allocation
+Kknagar,4,3,0,0,4,0,No Additional Allocation
+Kochadai,1,3,2,0,1,2,No Additional Allocation
+Mattuthavani,1,3,2,0,1,2,No Additional Allocation
+Melur,1,3,2,0,1,2,No Additional Allocation
+Mkuniversity,1,3,2,0,1,2,No Additional Allocation
+West Veli Street,1,3,2,0,1,2,No Additional Allocation

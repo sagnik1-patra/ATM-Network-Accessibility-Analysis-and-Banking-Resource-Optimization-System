@@ -1,0 +1,57 @@
+project:
+  name: ATM Network Accessibility Analysis and Banking Resource Optimization System
+  version: 1.0.0
+  description: ATM distribution analysis and banking infrastructure classification
+dataset:
+  filename: list_of_atm_centres_2017_18.csv
+  path: C:\Users\sagni\Downloads\ATM Network Accessibility Analysis and Banking Resource
+    Optimization System\list_of_atm_centres_2017_18.csv
+  original_records: 11
+  processed_records: 86
+  unique_locations: 58
+  total_banks: 11
+  estimated_total_atms: 87
+training:
+  random_state: 42
+  test_size: 0.25862068965517243
+  epochs: 150
+  batch_size: 8
+  optimizer: Adam
+  learning_rate: 0.001
+features:
+- Unique_Banks
+- Maximum_Bank_ATMs
+- Bank_Concentration
+target: Coverage_Class
+classes:
+  0: Low Coverage
+  1: Medium Coverage
+  2: High Coverage
+coverage_thresholds:
+  low: 1 ATM
+  medium: 2 to 3 ATMs
+  high: 4 or more ATMs
+models:
+  deployment_model: Random Forest
+  machine_learning:
+  - Random Forest
+  - Decision Tree
+  - Logistic Regression
+  deep_learning: Artificial Neural Network
+  clustering: K-Means
+output_files:
+  h5: atm_model.h5
+  pkl: atm_model.pkl
+  yaml: config.yaml
+  json: metadata.json
+optimization:
+  ais_enabled: false
+  pso_enabled: false
+  objective: Investigate locations with low listed ATM coverage
+limitations:
+- Historical dataset from 2017-18
+- Small number of observations
+- Coverage labels are rule-based
+- No population or transaction data
+- No geographical coordinates
+- ATM counts are estimated from listings

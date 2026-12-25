@@ -1,0 +1,51 @@
+project:
+  name: ATM Network Accessibility Analysis and Banking Resource Optimization System
+  version: 2.0.0
+  optimization_algorithm: Artificial Immune System - CLONALG
+ais:
+  population_size: 20
+  generations: 25
+  selected_antibodies: 5
+  clones_per_antibody: 4
+  random_replacements: 3
+  cross_validation_folds: 3
+  fitness_function: Macro F1 Score
+  best_affinity: 0.873015873015873
+optimized_parameters:
+  n_estimators: 137
+  max_depth: 7
+  min_samples_split: 3
+  min_samples_leaf: 1
+  max_features: 0.973
+features:
+- Unique_Banks
+- Maximum_Bank_ATMs
+- Bank_Concentration
+classes:
+  0: Low Coverage
+  1: Medium Coverage
+  2: High Coverage
+performance:
+  baseline_accuracy: 1.0
+  ais_accuracy: 1.0
+  accuracy_difference_percentage_points: 0.0
+resource_optimization:
+  atm_budget: 10
+  effective_budget: 10
+  target_atms_per_location: 3
+  population_size: 30
+  generations: 50
+  allocated_atms: 10
+  objective: Minimize remaining squared ATM deficit
+output_files:
+  h5: ais_atm_model.h5
+  pkl: ais_atm_model.pkl
+  yaml: ais_config.yaml
+  json: ais_metadata.json
+limitations:
+- Small historical dataset
+- Rule-based coverage labels
+- Input features indirectly encode ATM counts
+- No actual ATM demand data
+- Resource allocation is a hypothetical simulation
+- AIS does not optimize the companion ANN

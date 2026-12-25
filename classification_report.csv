@@ -1,0 +1,7 @@
+Coverage_Category,precision,recall,f1-score,support
+Low Coverage,1.0,1.0,1.0,11.0
+Medium Coverage,1.0,1.0,1.0,3.0
+High Coverage,1.0,1.0,1.0,1.0
+accuracy,1.0,1.0,1.0,1.0
+macro avg,1.0,1.0,1.0,15.0
+weighted avg,1.0,1.0,1.0,15.0

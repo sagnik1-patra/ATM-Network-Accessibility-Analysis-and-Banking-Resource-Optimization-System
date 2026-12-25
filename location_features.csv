@@ -1,0 +1,59 @@
+Location,Total_ATMs,Unique_Banks,Maximum_Bank_ATMs,ATM_Per_Bank,Bank_Diversity,Bank_Concentration,Coverage_Score,Coverage_Class,Coverage_Label,ATM_Cluster,Predicted_Coverage_Class,Predicted_Coverage_Label,ANN_Predicted_Class,ANN_Predicted_Label,Recommendation,Expansion_Priority
+Aavin,1,1,1,1.0,0.09090909090909091,1.0,1.0,0,Low Coverage,0,0,Low Coverage,0,Low Coverage,Investigate potential expansion,0.5
+Alagappan Nagar,1,1,1,1.0,0.09090909090909091,1.0,1.0,0,Low Coverage,0,0,Low Coverage,0,Low Coverage,Investigate potential expansion,0.5
+Alangulam,1,1,1,1.0,0.09090909090909091,1.0,1.0,0,Low Coverage,0,0,Low Coverage,0,Low Coverage,Investigate potential expansion,0.5
+Amman Sannathi,1,1,1,1.0,0.09090909090909091,1.0,1.0,0,Low Coverage,0,0,Low Coverage,0,Low Coverage,Investigate potential expansion,0.5
+Anna Nagar,6,6,1,1.0,0.5454545454545454,0.16666666666666666,6.0,2,High Coverage,1,2,High Coverage,2,High Coverage,Maintain and monitor infrastructure,0.14285714285714285
+Apollo Nagar,1,1,1,1.0,0.09090909090909091,1.0,1.0,0,Low Coverage,0,0,Low Coverage,0,Low Coverage,Investigate potential expansion,0.5
+Arasaradi,1,1,1,1.0,0.09090909090909091,1.0,1.0,0,Low Coverage,0,0,Low Coverage,0,Low Coverage,Investigate potential expansion,0.5
+Bibikulam,2,2,1,1.0,0.18181818181818182,0.5,2.0,1,Medium Coverage,1,1,Medium Coverage,1,Medium Coverage,Review existing coverage,0.3333333333333333
+Bsnl Complex,1,1,1,1.0,0.09090909090909091,1.0,1.0,0,Low Coverage,0,0,Low Coverage,0,Low Coverage,Investigate potential expansion,0.5
+Bypass Road,3,3,1,1.0,0.2727272727272727,0.3333333333333333,3.0,1,Medium Coverage,1,1,Medium Coverage,1,Medium Coverage,Review existing coverage,0.25
+Chinna Chokkikulam,1,1,1,1.0,0.09090909090909091,1.0,1.0,0,Low Coverage,0,0,Low Coverage,0,Low Coverage,Investigate potential expansion,0.5
+Collectorate,1,1,1,1.0,0.09090909090909091,1.0,1.0,0,Low Coverage,0,0,Low Coverage,0,Low Coverage,Investigate potential expansion,0.5
+Court,1,1,1,1.0,0.09090909090909091,1.0,1.0,0,Low Coverage,0,0,Low Coverage,0,Low Coverage,Investigate potential expansion,0.5
+Dhanappa Mudali Street,1,1,1,1.0,0.09090909090909091,1.0,1.0,0,Low Coverage,0,0,Low Coverage,0,Low Coverage,Investigate potential expansion,0.5
+East Avani Moola Street,1,1,1,1.0,0.09090909090909091,1.0,1.0,0,Low Coverage,0,0,Low Coverage,0,Low Coverage,Investigate potential expansion,0.5
+East Masi Street,1,1,1,1.0,0.09090909090909091,1.0,1.0,0,Low Coverage,0,0,Low Coverage,0,Low Coverage,Investigate potential expansion,0.5
+East Veli Street,1,1,1,1.0,0.09090909090909091,1.0,1.0,0,Low Coverage,0,0,Low Coverage,0,Low Coverage,Investigate potential expansion,0.5
+Gnanaolivupuram,2,2,1,1.0,0.18181818181818182,0.5,2.0,1,Medium Coverage,1,1,Medium Coverage,1,Medium Coverage,Review existing coverage,0.3333333333333333
+Goods Shed Street,2,2,1,1.0,0.18181818181818182,0.5,2.0,1,Medium Coverage,1,1,Medium Coverage,1,Medium Coverage,Review existing coverage,0.3333333333333333
+Grand Central West Perumal Maistry Street,1,1,1,1.0,0.09090909090909091,1.0,1.0,0,Low Coverage,0,0,Low Coverage,0,Low Coverage,Investigate potential expansion,0.5
+Kalavasal,1,1,1,1.0,0.09090909090909091,1.0,1.0,0,Low Coverage,0,0,Low Coverage,0,Low Coverage,Investigate potential expansion,0.5
+Kalavasal Road,1,1,1,1.0,0.09090909090909091,1.0,1.0,0,Low Coverage,0,0,Low Coverage,0,Low Coverage,Investigate potential expansion,0.5
+Kamarajar Salai,2,2,1,1.0,0.18181818181818182,0.5,2.0,1,Medium Coverage,1,1,Medium Coverage,1,Medium Coverage,Review existing coverage,0.3333333333333333
+Kknagar,4,3,2,1.3333333333333333,0.2727272727272727,0.5,3.6,2,High Coverage,2,2,High Coverage,2,High Coverage,Maintain and monitor infrastructure,0.2
+Kochadai,1,1,1,1.0,0.09090909090909091,1.0,1.0,0,Low Coverage,0,0,Low Coverage,0,Low Coverage,Investigate potential expansion,0.5
+Lady Doak College,1,1,1,1.0,0.09090909090909091,1.0,1.0,0,Low Coverage,0,0,Low Coverage,0,Low Coverage,Investigate potential expansion,0.5
+Madura Coats,1,1,1,1.0,0.09090909090909091,1.0,1.0,0,Low Coverage,0,0,Low Coverage,0,Low Coverage,Investigate potential expansion,0.5
+Madurai Corporation Main Building,1,1,1,1.0,0.09090909090909091,1.0,1.0,0,Low Coverage,0,0,Low Coverage,0,Low Coverage,Investigate potential expansion,0.5
+Mattuthavani,1,1,1,1.0,0.09090909090909091,1.0,1.0,0,Low Coverage,0,0,Low Coverage,0,Low Coverage,Investigate potential expansion,0.5
+Meenakshi Mission Hospital And Research Institute,1,1,1,1.0,0.09090909090909091,1.0,1.0,0,Low Coverage,0,0,Low Coverage,0,Low Coverage,Investigate potential expansion,0.5
+Melur,1,1,1,1.0,0.09090909090909091,1.0,1.0,0,Low Coverage,0,0,Low Coverage,0,Low Coverage,Investigate potential expansion,0.5
+Mkuniversity,1,1,1,1.0,0.09090909090909091,1.0,1.0,0,Low Coverage,0,0,Low Coverage,0,Low Coverage,Investigate potential expansion,0.5
+Narayanapuram,3,3,1,1.0,0.2727272727272727,0.3333333333333333,3.0,1,Medium Coverage,1,1,Medium Coverage,1,Medium Coverage,Review existing coverage,0.25
+North Veli Street,2,2,1,1.0,0.18181818181818182,0.5,2.0,1,Medium Coverage,1,1,Medium Coverage,1,Medium Coverage,Review existing coverage,0.3333333333333333
+Palanganatham,3,3,1,1.0,0.2727272727272727,0.3333333333333333,3.0,1,Medium Coverage,1,1,Medium Coverage,1,Medium Coverage,Review existing coverage,0.25
+Pasumalai,1,1,1,1.0,0.09090909090909091,1.0,1.0,0,Low Coverage,0,0,Low Coverage,0,Low Coverage,Investigate potential expansion,0.5
+Police Commissioner Office,1,1,1,1.0,0.09090909090909091,1.0,1.0,0,Low Coverage,0,0,Low Coverage,0,Low Coverage,Investigate potential expansion,0.5
+Pudur,1,1,1,1.0,0.09090909090909091,1.0,1.0,0,Low Coverage,0,0,Low Coverage,0,Low Coverage,Investigate potential expansion,0.5
+Railway Quarters,1,1,1,1.0,0.09090909090909091,1.0,1.0,0,Low Coverage,0,0,Low Coverage,0,Low Coverage,Investigate potential expansion,0.5
+Railway Station,4,4,1,1.0,0.36363636363636365,0.25,4.0,2,High Coverage,1,2,High Coverage,2,High Coverage,Maintain and monitor infrastructure,0.2
+Rajaji Hospital,1,1,1,1.0,0.09090909090909091,1.0,1.0,0,Low Coverage,0,0,Low Coverage,0,Low Coverage,Investigate potential expansion,0.5
+Reserve Line,1,1,1,1.0,0.09090909090909091,1.0,1.0,0,Low Coverage,0,0,Low Coverage,0,Low Coverage,Investigate potential expansion,0.5
+Shenoy Complex,1,1,1,1.0,0.09090909090909091,1.0,1.0,0,Low Coverage,0,0,Low Coverage,0,Low Coverage,Investigate potential expansion,0.5
+Simmakkal,1,1,1,1.0,0.09090909090909091,1.0,1.0,0,Low Coverage,0,0,Low Coverage,0,Low Coverage,Investigate potential expansion,0.5
+South Masi Street,2,2,1,1.0,0.18181818181818182,0.5,2.0,1,Medium Coverage,1,1,Medium Coverage,1,Medium Coverage,Review existing coverage,0.3333333333333333
+South Veli Street,2,2,1,1.0,0.18181818181818182,0.5,2.0,1,Medium Coverage,1,1,Medium Coverage,1,Medium Coverage,Review existing coverage,0.3333333333333333
+Subramaniyapuram,1,1,1,1.0,0.09090909090909091,1.0,1.0,0,Low Coverage,0,0,Low Coverage,0,Low Coverage,Investigate potential expansion,0.5
+Tallakulam,4,4,1,1.0,0.36363636363636365,0.25,4.0,2,High Coverage,1,2,High Coverage,2,High Coverage,Maintain and monitor infrastructure,0.2
+Teppakulam,1,1,1,1.0,0.09090909090909091,1.0,1.0,0,Low Coverage,0,0,Low Coverage,0,Low Coverage,Investigate potential expansion,0.5
+Thirumangalam,1,1,1,1.0,0.09090909090909091,1.0,1.0,0,Low Coverage,0,0,Low Coverage,0,Low Coverage,Investigate potential expansion,0.5
+Thirunagar,2,2,1,1.0,0.18181818181818182,0.5,2.0,1,Medium Coverage,1,1,Medium Coverage,1,Medium Coverage,Review existing coverage,0.3333333333333333
+Town Hall Road,1,1,1,1.0,0.09090909090909091,1.0,1.0,0,Low Coverage,0,0,Low Coverage,0,Low Coverage,Investigate potential expansion,0.5
+Tvs Nagar,1,1,1,1.0,0.09090909090909091,1.0,1.0,0,Low Coverage,0,0,Low Coverage,0,Low Coverage,Investigate potential expansion,0.5
+Vilakkuthoon,2,2,1,1.0,0.18181818181818182,0.5,2.0,1,Medium Coverage,1,1,Medium Coverage,1,Medium Coverage,Review existing coverage,0.3333333333333333
+Vinayaganagar,1,1,1,1.0,0.09090909090909091,1.0,1.0,0,Low Coverage,0,0,Low Coverage,0,Low Coverage,Investigate potential expansion,0.5
+Visalakshipuram,1,1,1,1.0,0.09090909090909091,1.0,1.0,0,Low Coverage,0,0,Low Coverage,0,Low Coverage,Investigate potential expansion,0.5
+West Masi Street,1,1,1,1.0,0.09090909090909091,1.0,1.0,0,Low Coverage,0,0,Low Coverage,0,Low Coverage,Investigate potential expansion,0.5
+West Veli Street,1,1,1,1.0,0.09090909090909091,1.0,1.0,0,Low Coverage,0,0,Low Coverage,0,Low Coverage,Investigate potential expansion,0.5
